@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aviation Analytics</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">MongoDB Aviation Analytics</p>
+      <h1>Aviation dashboard</h1>
+    </div>
+    <span id="status" class="status">Connecting...</span>
+  </header>
+
+  <main>
+    <section class="controls" aria-label="Analytics selector">
+      <label for="analyticsType">Analysis</label>
+      <select id="analyticsType">
+        <option value="carriers">Flights by carrier</option>
+        <option value="airports">Busiest airports</option>
+        <option value="routes">Common routes</option>
+        <option value="weekdays">Weekday delays</option>
+        <option value="carrierDelays">Highest delay carriers</option>
+        <option value="routeDelays">Highest delay routes</option>
+        <option value="states">Delay by origin state</option>
+      </select>
+    </section>
+
+    <section class="summary" id="summary"></section>
+    <section class="table-wrap">
+      <table>
+        <thead id="tableHead"></thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

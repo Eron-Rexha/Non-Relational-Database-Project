@@ -1,0 +1,16 @@
+{
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "import": "node scripts/importData.js",
+    "seed": "node scripts/seedSampleData.js",
+    "analytics": "node scripts/runAnalytics.js"
+  },
+  "dependencies": {
+    "@fast-csv/parse": "^5.0.2",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongodb": "^6.12.0"
+  },
+  "devDependencies": {}
+}
